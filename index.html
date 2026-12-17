@@ -75,7 +75,14 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 .open{margin:10px 0 0}
 .sus{display:inline-block;margin-left:6px;font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:4px;background:#b42318;color:#fff}
 .oage{display:block;color:var(--mute);font-size:12px}.oage.old{color:var(--neg)}
+button.add.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .stale{background:#b42318;color:#fff;font-weight:700;padding:12px 20px;text-align:center}
+#slipbar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);padding:12px 20px}
+#slipbar[hidden]{display:none}
+#slipbar b{display:block;font-size:14px}
+#sliplist{display:block;font-size:13px;opacity:.75;max-width:62vw}
+#slipbar .go{background:var(--bg);color:var(--ink)}
+#slipclear{background:transparent;color:var(--bg);border-color:transparent}
 .tier{margin:0 0 22px}
 .tier>header{display:flex;gap:14px;align-items:center;padding:0 0 8px;border:0}
 .mark{width:36px;height:36px;display:grid;place-items:center;font-weight:750;font-size:16px;border:1px solid var(--line);flex:none}
@@ -103,7 +110,7 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <header><div>
 <p class="brand">Desk</p>
 <h1>Board · 3</h1>
-<p id="age" data-t="1797537878">Updated Thu Dec 17, 2:04 PM. Agreed plays, ranked. Nothing on this page is submitted.</p>
+<p id="age" data-t="1797538295">Updated Thu Dec 17, 2:11 PM. Agreed plays, ranked. Nothing on this page is submitted.</p>
 </div></header>
 <main>
 <div class="bar" id="f">
@@ -118,23 +125,23 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <td class="n">58.1%</td><td class="n">54.3%</td>
 <td class="n edge" data-v="0.03880">+3.9%</td>
 <td class="wide">10 book prices and the stat read agree on Less. Sharp on this side.</td><td>Thu 6:40 PM</td>
-<td class="wide"><a class="go" href="https://app.prizepicks.com/?projections=18256090-u-1.5" target="_blank" rel="noopener">Open pick</a></td></tr><tr data-site="prizepicks">
+<td class="wide"><button type="button" class="go add" data-id="18256090" data-side="Less" data-line="1.5" data-player="Gavin McKenna" data-stat="Shots on Goal">Add</button></td></tr><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
-<td><b>Quentin Johnston</b><small>NFL &middot; San Francisco 49ers @ Los Angeles Chargers</small><small>San Francisco 49ers allow 19.8 a game (7 of 32). Los Angeles Chargers 292.8 yards a game (29th). 1 of 5 recent games cleared 45.5. average 38.4. z +0.1. season 452 against recent 38.4. opponent defense 7 of 32.</small></td>
+<td><b>Quentin Johnston</b><small>NFL &middot; San Francisco 49ers @ Los Angeles Chargers</small><small>San Francisco 49ers allow 19.8 a game (7 of 32). Los Angeles Chargers 292.8 yards a game (29th). 1 of 5 recent games cleared 45.5. average 38.4. z +0.0. season 452 against recent 38.4. opponent defense 7 of 32.</small></td>
 <td>Rec Yds</td><td class="n">45.5</td>
 <td><span class="side less">Less</span></td>
 <td class="n">58.0%</td><td class="n">54.3%</td>
 <td class="n edge" data-v="0.03730">+3.7%</td>
 <td class="wide">10 book prices and the stat read agree on Less. Sharp on this side.</td><td>Thu 7:15 PM</td>
-<td class="wide"><a class="go" href="https://app.prizepicks.com/?projections=18188747-u-45.5" target="_blank" rel="noopener">Open pick</a></td></tr></tbody></table></div></section><section class="tier tier-b"><header><span class="mark">B</span><div><b>Tier B</b><small>Two or three book prices agree. Gap under 7%.</small></div><em>1</em></header><div class="scroll"><table><thead><tr><th>Site</th><th>Player</th><th>Stat</th><th>Line</th><th>Side</th><th>Fair</th><th>Need</th><th>Edge</th><th>Agreement</th><th>Starts</th><th></th></tr></thead><tbody><tr data-site="prizepicks">
+<td class="wide"><button type="button" class="go add" data-id="18188747" data-side="Less" data-line="45.5" data-player="Quentin Johnston" data-stat="Rec Yds">Add</button></td></tr></tbody></table></div></section><section class="tier tier-b"><header><span class="mark">B</span><div><b>Tier B</b><small>Two or three book prices agree. Gap under 7%.</small></div><em>1</em></header><div class="scroll"><table><thead><tr><th>Site</th><th>Player</th><th>Stat</th><th>Line</th><th>Side</th><th>Fair</th><th>Need</th><th>Edge</th><th>Agreement</th><th>Starts</th><th></th></tr></thead><tbody><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Toumani Camara</b><small>NBA &middot; Portland Trail Blazers @ Indiana Pacers</small><small>Portland Trail Blazers pace 102.3 (1st). Indiana Pacers allow 113.8 a game (18 of 30). opponent pace 100.3 (2nd). season FG 42.6%, 3P 36.9%, FT 77.8%, assist/turnover 1.23, 31.4 minutes. team scoring efficiency 1.295. 3 of 5 recent games cleared 1.5. average 2.2. z -0.3. opponent defense 18 of 30.</small></td>
 <td>Blks+Stls</td><td class="n">1.5</td>
 <td><span class="side less">Less</span></td>
-<td class="n">57.1%</td><td class="n">54.3%</td>
-<td class="n edge" data-v="0.02860">+2.9%</td>
-<td class="wide">3 book prices agree on Less. Sharp on this side.</td><td>Thu 6:10 PM</td>
-<td class="wide"><a class="go" href="https://app.prizepicks.com/?projections=18253911-u-1.5" target="_blank" rel="noopener">Open pick</a></td></tr></tbody></table></div></section>
+<td class="n">57.2%</td><td class="n">54.3%</td>
+<td class="n edge" data-v="0.02920">+2.9%</td>
+<td class="wide">2 book prices agree on Less. Sharp on this side.</td><td>Thu 6:10 PM</td>
+<td class="wide"><button type="button" class="go add" data-id="18253911" data-side="Less" data-line="1.5" data-player="Toumani Camara" data-stat="Blks+Stls">Add</button></td></tr></tbody></table></div></section>
 
 
 
@@ -166,7 +173,7 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <div><b>55.8%</b><span>Hit rate: 221 of 396 graded (expected 57.8%)</span></div>
 <div><b class="negv">-2.0 pts</b><span>Actual minus expected</span></div>
 <div><b class="negv">-3.33 pts</b><span>Closing line value, games played (424 props; moved our way on 20%): + toward our picks, &minus; against</span></div>
-<div><b class="negv">-3.85 pts</b><span>Price drift so far, games not started yet (84 props) &middot; 97 pending</span></div>
+<div><b class="negv">-3.82 pts</b><span>Price drift so far, games not started yet (84 props) &middot; 97 pending</span></div>
 </div><h3>By starting edge</h3><div class='scroll'><table class='ptab'><thead><tr><th>Edge</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>+2 to 3%</td><td class='n'>233</td><td class='n'>175</td><td class='n'>56.7%</td><td class='n'>56.0%</td><td class='n negv'>-0.7</td><td class='n'>-2.89</td></tr><tr><td>+3 to 4%</td><td class='n'>125</td><td class='n'>101</td><td class='n'>57.7%</td><td class='n'>58.4%</td><td class='n pos'>+0.7</td><td class='n'>-2.73</td></tr><tr><td>+4 to 6%</td><td class='n'>128</td><td class='n'>101</td><td class='n'>59.0%</td><td class='n'>49.5%</td><td class='n negv'>-9.5</td><td class='n'>-4.39</td></tr><tr><td>+6% or more</td><td class='n'>29</td><td class='n'>19</td><td class='n'>62.7%</td><td class='n'>73.7%</td><td class='n pos'>+11.0</td><td class='n'>-5.02</td></tr></tbody></table></div><h3>By sport</h3><div class='scroll'><table class='ptab'><thead><tr><th>Sport</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>CFB</td><td class='n'>15</td><td class='n'>0</td><td class='n'>&ndash;</td><td class='n'>&ndash;</td><td class='n '>&ndash;</td><td class='n'>-5.49</td></tr><tr><td>NFL</td><td class='n'>59</td><td class='n'>39</td><td class='n'>58.0%</td><td class='n'>46.2%</td><td class='n negv'>-11.9</td><td class='n'>-5.74</td></tr><tr><td>NBA</td><td class='n'>291</td><td class='n'>246</td><td class='n'>57.8%</td><td class='n'>56.1%</td><td class='n negv'>-1.7</td><td class='n'>-3.29</td></tr><tr><td>CBB</td><td class='n'>37</td><td class='n'>35</td><td class='n'>57.5%</td><td class='n'>51.4%</td><td class='n negv'>-6.0</td><td class='n'>-1.47</td></tr><tr><td>NHL</td><td class='n'>113</td><td class='n'>76</td><td class='n'>57.9%</td><td class='n'>61.8%</td><td class='n pos'>+4.0</td><td class='n'>-2.44</td></tr></tbody></table></div><h3>By site</h3><div class='scroll'><table class='ptab'><thead><tr><th>Site</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>PrizePicks</td><td class='n'>433</td><td class='n'>330</td><td class='n'>57.7%</td><td class='n'>55.8%</td><td class='n negv'>-2.0</td><td class='n'>-3.35</td></tr><tr><td>Underdog</td><td class='n'>241</td><td class='n'>185</td><td class='n'>57.8%</td><td class='n'>56.8%</td><td class='n negv'>-1.0</td><td class='n'>-3.66</td></tr></tbody></table></div><h3>By rule set</h3><div class='scroll'><table class='ptab'><thead><tr><th>Set</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>Original rules (Dec 11-12)</td><td class='n'>229</td><td class='n'>211</td><td class='n'>57.8%</td><td class='n'>57.8%</td><td class='n pos'>+0.1</td><td class='n'>-3.69</td></tr><tr><td>Original rules + 3-book layer</td><td class='n'>257</td><td class='n'>157</td><td class='n'>57.6%</td><td class='n'>55.4%</td><td class='n negv'>-2.2</td><td class='n'>-2.90</td></tr><tr><td>Strict rules (Dec 12-15)</td><td class='n'>29</td><td class='n'>28</td><td class='n'>59.4%</td><td class='n'>42.9%</td><td class='n negv'>-16.5</td><td class='n'>-3.04</td></tr></tbody></table></div><h3>Latest graded props</h3><div class='scroll'><table class='ptab'><thead><tr><th></th><th>Prop</th><th>Expected</th><th>At close</th><th>Result</th></tr></thead><tbody><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Tomas Hertl</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; UD</small></td><td class='n'>62.9%</td><td class='n'>55.1%</td><td>got 0</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jack Eichel</b> Less 3.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP+UD</small></td><td class='n'>58.2%</td><td class='n'>57.2%</td><td>got 3</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Will Smith</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP</small></td><td class='n'>57.8%</td><td class='n'>61.4%</td><td>got 1</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Trevor Connelly</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP</small></td><td class='n'>57.4%</td><td class='n'>56.5%</td><td>got 7</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Walker Kessler</b> Less 11.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>60.2%</td><td class='n'>59.2%</td><td>got 12</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Jonathan Kuminga</b> Less 1.5 3PM<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>59.4%</td><td class='n'>51.8%</td><td>got 3</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ziaire Williams</b> Less 9.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>58.8%</td><td class='n'>58.8%</td><td>got 6</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>LaMelo Ball</b> Less 3.5 3PM<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>58.5%</td><td class='n'>52.5%</td><td>got 5</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Quentin Grimes</b> Less 2.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD+PP</small></td><td class='n'>58.5%</td><td class='n'>50.7%</td><td>got 4</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jake LaRavia</b> Less 6.5 Points<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD+PP</small></td><td class='n'>58.1%</td><td class='n'>59.6%</td><td>got 6</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Luka Doncic</b> Less 47.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD</small></td><td class='n'>57.0%</td><td class='n'>56.2%</td><td>got 50</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jaden McDaniels</b> Less 16.5 Points<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.8%</td><td class='n'>42.5%</td><td>got 15</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Austin Reaves</b> Less 9.5 Reb+Ast<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.6%</td><td class='n'>59.9%</td><td>got 14</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Matisse Thybulle</b> Less 2.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.5%</td><td class='n'>55.9%</td><td>got 4</td></tr><tr><td><span class='mk void'>&ndash;</span></td><td><b>Terrence Shannon Jr.</b> Less 17.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD</small></td><td class='n'>59.6%</td><td class='n'>62.1%</td><td>DNP</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jackson LaCombe</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; PP</small></td><td class='n'>58.2%</td><td class='n'>55.2%</td><td>got 0</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Filip Hronek</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; UD</small></td><td class='n'>56.7%</td><td class='n'>52.5%</td><td>got 2</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ian Moore</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; PP</small></td><td class='n'>56.5%</td><td class='n'>54.9%</td><td>got 0</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Victor Eklund</b> Less 1.5 Shots on Goal<small>NHL &middot; New York Islanders @ Colorado Avalanche &middot; PP</small></td><td class='n'>58.8%</td><td class='n'>58.6%</td><td>got 2</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Martin Necas</b> Less 2.5 Shots on Goal<small>NHL &middot; New York Islanders @ Colorado Avalanche &middot; PP</small></td><td class='n'>56.3%</td><td class='n'>53.7%</td><td>got 4</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ryan Rollins</b> More 13.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>59.9%</td><td class='n'>52.4%</td><td>got 16</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Brayden Burries</b> Less 19.5 Pts+Reb<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>58.5%</td><td class='n'>53.7%</td><td>got 21</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Kel&#x27;el Ware</b> Less 13.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; UD+PP</small></td><td class='n'>57.1%</td><td class='n'>52.9%</td><td>got 7</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Amen Thompson</b> Less 26.5 PRA<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>56.9%</td><td class='n'>55.4%</td><td>got 19</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Alperen Sengun</b> Less 20.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; UD+PP</small></td><td class='n'>56.8%</td><td class='n'>50.2%</td><td>got 15</td></tr></tbody></table></div><p class="note">Full history for Excel: prop_history.csv in your prop-finder folder.</p>
 
 <h2>Found earlier today</h2>
@@ -175,23 +182,23 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Gavin McKenna</b></td><td>Shots on Goal</td>
 <td class="n">1.5</td><td>Less</td>
-<td class="n">+3.9%</td><td>11:33</td><td>14:04</td>
+<td class="n">+3.9%</td><td>11:33</td><td>14:11</td>
 <td><span class="live">Still +EV</span></td></tr><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Toumani Camara</b></td><td>Blks+Stls</td>
 <td class="n">1.5</td><td>Less</td>
-<td class="n">+4.7%</td><td>13:53</td><td>14:04</td>
+<td class="n">+4.7%</td><td>13:53</td><td>14:11</td>
+<td><span class="live">Still +EV</span></td></tr><tr data-site="prizepicks">
+<td><span class="pp">PrizePicks</span></td>
+<td><b>Quentin Johnston</b></td><td>Rec Yds</td>
+<td class="n">45.5</td><td>Less</td>
+<td class="n">+3.7%</td><td>14:01</td><td>14:11</td>
 <td><span class="live">Still +EV</span></td></tr><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Ladd McConkey</b></td><td>Longest Reception</td>
 <td class="n">21.5</td><td>More</td>
 <td class="n">+3.3%</td><td>14:00</td><td>14:04</td>
-<td><span class="gone">Gone</span></td></tr><tr data-site="prizepicks">
-<td><span class="pp">PrizePicks</span></td>
-<td><b>Quentin Johnston</b></td><td>Rec Yds</td>
-<td class="n">45.5</td><td>Less</td>
-<td class="n">+3.7%</td><td>14:01</td><td>14:04</td>
-<td><span class="live">Still +EV</span></td></tr><tr data-site="underdog">
+<td><span class="gone">Gone</span></td></tr><tr data-site="underdog">
 <td><span class="ud">Underdog</span></td>
 <td><b>Nickeil Alexander-Walker</b></td><td>Points</td>
 <td class="n">22.5</td><td>Less</td>
@@ -1609,6 +1616,10 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <td><span class="gone">Gone</span></td></tr></tbody></table></div>
 
 <footer>Full scan of every sport every 0.5 min; props on this page are re-priced every 10s in between; this page reloads every 15s. Reloads itself every minute (the online copy can lag a few minutes behind). Fair odds are de-vigged from the sportsbooks listed; check the line in the app before you play it.</footer>
+<div id="slipbar" hidden>
+<div><b id="slipcount"></b><span id="sliplist"></span></div>
+<div style="display:flex;gap:8px;align-items:center"><a id="slipopen" class="go" target="_blank" rel="noopener">Open these in PrizePicks</a><button type="button" id="slipclear">Clear</button></div>
+</div>
 </main>
 <script>
 {
@@ -1668,6 +1679,40 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
   let saved = 'all';
   try { saved = localStorage.getItem('propSite') || 'all'; } catch (e) {}
   apply(saved);
+
+  // PrizePicks opens one slip per link, so picks are collected here and opened once.
+  const bar = document.getElementById('slipbar');
+  function loadSlip() {
+    try { return JSON.parse(localStorage.getItem('deskSlip') || '[]'); } catch (e) { return []; }
+  }
+  function drawSlip(picks) {
+    const ids = new Set(picks.map(p => String(p.id)));
+    document.querySelectorAll('button.add').forEach(b => {
+      const on = ids.has(b.dataset.id);
+      b.classList.toggle('on', on);
+      b.textContent = on ? 'Added' : 'Add';
+    });
+    if (!picks.length) { bar.hidden = true; return; }
+    bar.hidden = false;
+    document.getElementById('slipcount').textContent = picks.length + (picks.length === 1 ? ' pick on this slip' : ' picks on this slip');
+    document.getElementById('sliplist').textContent = picks.map(p => p.player + ' ' + p.side + ' ' + p.line + ' ' + p.stat).join(' · ');
+    const parts = picks.map(p => p.id + '-' + (p.side === 'More' ? 'o' : 'u') + '-' + p.line);
+    document.getElementById('slipopen').href = 'https://app.prizepicks.com/?projections=' + parts.join(',');
+  }
+  function saveSlip(picks) {
+    try { localStorage.setItem('deskSlip', JSON.stringify(picks)); } catch (e) {}
+    drawSlip(picks);
+  }
+  document.querySelectorAll('button.add').forEach(b => b.addEventListener('click', () => {
+    let picks = loadSlip().filter(p => String(p.id) !== b.dataset.id && p.player !== b.dataset.player);
+    if (!b.classList.contains('on')) {
+      if (picks.length >= 6) return;
+      picks.push({id: b.dataset.id, side: b.dataset.side, line: b.dataset.line, player: b.dataset.player, stat: b.dataset.stat});
+    }
+    saveSlip(picks);
+  }));
+  document.getElementById('slipclear').addEventListener('click', () => saveSlip([]));
+  drawSlip(loadSlip());
 
   // Click a column header to sort
   document.querySelectorAll('table').forEach(t => {
