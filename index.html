@@ -2,15 +2,16 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="15">
-<title>Prop edges</title>
+<title>Desk</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d14,#e8ebf5);--mute:light-dark(#5a6078,#9aa2bd);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d9def0,#242c45);--blue:#1240e0;--pos:light-dark(#0a7a3d,#3ddc84);--neg:light-dark(#b42318,#ff7a6e)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",Inter,system-ui,sans-serif}
-header{background:var(--blue);color:#fff;padding:18px 20px}
-header div,main{max-width:1240px;margin:0 auto}
-h1{margin:0;font-size:clamp(26px,4vw,40px);line-height:1.05;font-weight:650}
-header p{margin:6px 0 0;opacity:.85}
+header{background:transparent;color:var(--ink);padding:22px 20px 8px;border-bottom:1px solid var(--line)}
+header div,main{max-width:1100px;margin:0 auto}
+.brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:6px}
+h1{margin:0;font-size:clamp(22px,3vw,30px);line-height:1.15;font-weight:650;letter-spacing:-.02em}
+header p{margin:4px 0 0;color:var(--mute);font-size:14px}
 main{padding:16px 20px 40px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:22px}
 .stats div{background:var(--zone);padding:12px 14px}
@@ -75,6 +76,15 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 .sus{display:inline-block;margin-left:6px;font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:4px;background:#b42318;color:#fff}
 .oage{display:block;color:var(--mute);font-size:12px}.oage.old{color:var(--neg)}
 .stale{background:#b42318;color:#fff;font-weight:700;padding:12px 20px;text-align:center}
+.tier{margin:0 0 22px}
+.tier>header{display:flex;gap:14px;align-items:center;padding:0 0 8px;border:0}
+.mark{width:36px;height:36px;display:grid;place-items:center;font-weight:750;font-size:16px;border:1px solid var(--line);flex:none}
+.tier-a .mark{background:var(--ink);color:var(--bg)}
+.tier>header div{flex:1}
+.tier>header b{display:block;font-size:15px}
+.tier>header small{color:var(--mute);font-size:13px}
+.tier>header em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums}
+.board-note{color:var(--mute);font-size:13px;margin:0 0 14px}
 @media(max-width:640px){
  header,main{padding-left:14px;padding-right:14px}
  thead{display:none}
@@ -90,39 +100,33 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
  td.empty{grid-column:1/-1;text-align:center!important}
 }
 </style></head><body>
-<header><div><h1>Play these · 2</h1>
-<p id="age" data-t="1797536773">Updated Thu Dec 17, 1:46 PM &middot; only picks the overseer kept. The other bots agreed, and the gap is a normal one. Nothing here is submitted.</p></div></header>
+<header><div>
+<p class="brand">Desk</p>
+<h1>Board · 2</h1>
+<p id="age" data-t="1797537139">Updated Thu Dec 17, 1:52 PM. Agreed plays, ranked. Nothing on this page is submitted.</p>
+</div></header>
 <main>
-<div class="stats">
-<div><b>+3.9%</b><span>Best edge</span></div>
-<div><b>54.25%</b><span>Break-even (5_flex)</span></div>
-<div><b>+2.0%</b><span>Minimum edge shown</span></div>
-<div><b class="g">NBA 3 &middot; CBB 10 &middot; NFL 1 &middot; CFB 3 &middot; NHL 9 &middot; WCBB 10</b><span>Games scanned</span></div>
-<div><b>4,279,181</b><span>API credits left &middot; 164 used last scan</span></div>
-</div>
-
-<h2>Play these</h2>
 <div class="bar" id="f">
 <button class="on" data-f="all">All</button><button data-f="prizepicks">PrizePicks</button><button data-f="underdog">Underdog</button>
 </div>
-<div class="scroll"><table id="live"><thead><tr><th>Site</th><th>Player</th><th>Stat</th><th>Line</th><th>Side</th><th>Fair</th><th>Break-even</th><th>Edge</th><th>Books</th><th>Starts</th><th>Play</th></tr></thead>
-<tbody><tr data-site="prizepicks">
+<p class="board-note">A is the strongest book agreement. C is still a play. Tiers do not remove a line.</p>
+<section class="tier tier-a"><header><span class="mark">A</span><div><b>Tier A</b><small>Four or more book prices agree. Gap under 7%.</small></div><em>2</em></header><div class="scroll"><table><thead><tr><th>Site</th><th>Player</th><th>Stat</th><th>Line</th><th>Side</th><th>Fair</th><th>Need</th><th>Edge</th><th>Agreement</th><th>Starts</th><th></th></tr></thead><tbody><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Gavin McKenna</b><small>NHL &middot; Toronto Maple Leafs @ New Jersey Devils</small><small>New Jersey Devils allow 2.9 a game (3 of 32). 1 of 5 recent games cleared 1.5. average 1.2. z +0.3. season 50 against recent 1.2. opponent defense 3 of 32.</small></td>
 <td>Shots on Goal</td><td class="n">1.5</td>
 <td><span class="side less">Less</span></td>
 <td class="n">58.1%</td><td class="n">54.3%</td>
-<td class="n edge" data-v="0.03880">+3.9%<i style="width:48%"></i></td>
-<td class="wide">10 book prices and the stat read agree on Less<small class="oage" data-iso=""></small></td><td>Thu 6:40 PM</td>
+<td class="n edge" data-v="0.03880">+3.9%</td>
+<td class="wide">10 book prices and the stat read agree on Less</td><td>Thu 6:40 PM</td>
 <td class="wide"><a class="go" href="https://app.prizepicks.com/?projections=18256090-u-1.5" target="_blank" rel="noopener">Open pick</a></td></tr><tr data-site="underdog">
 <td><span class="ud">Underdog</span></td>
 <td><b>Nickeil Alexander-Walker</b><small>NBA &middot; Atlanta Hawks @ Denver Nuggets</small><small>Atlanta Hawks pace 103.5 (1st). Denver Nuggets allow 115.9 a game (21 of 30). opponent pace 100.8 (3rd). season FG 40.1%, 3P 33.3%, FT 90.8%, assist/turnover 1.65, 31.7 minutes. team scoring efficiency 1.224. 1 of 5 recent games cleared 22.5. average 17.8. z +0.6. season 20.3 against recent 17.8. opponent defense 21 of 30.</small></td>
 <td>Points</td><td class="n">22.5</td>
-<td><span class="side less">Less</span></td>
-<td class="n">56.9%</td><td class="n">54.3%</td>
-<td class="n edge" data-v="0.02635">+2.6%<i style="width:33%"></i></td>
-<td class="wide">1 book price and the stat read agree on Less<small class="oage" data-iso=""></small></td><td>Thu 8:10 PM</td>
-<td class="wide"><a class="go alt" href="https://app.underdogsports.com/pick-em/higher-lower" target="_blank" rel="noopener">Open Underdog app (add picks by hand)</a></td></tr></tbody></table></div>
+<td><span class="side less">Lower</span></td>
+<td class="n">57.7%</td><td class="n">54.3%</td>
+<td class="n edge" data-v="0.03430">+3.4%</td>
+<td class="wide">8 book prices and the stat read agree on Less</td><td>Thu 8:10 PM</td>
+<td class="wide"><a class="go alt" href="https://app.underdogsports.com/pick-em/higher-lower" target="_blank" rel="noopener">Open Underdog app (add picks by hand)</a></td></tr></tbody></table></div></section>
 
 
 
@@ -154,7 +158,7 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <div><b>55.8%</b><span>Hit rate: 221 of 396 graded (expected 57.8%)</span></div>
 <div><b class="negv">-2.0 pts</b><span>Actual minus expected</span></div>
 <div><b class="negv">-3.33 pts</b><span>Closing line value, games played (424 props; moved our way on 20%): + toward our picks, &minus; against</span></div>
-<div><b class="negv">-3.90 pts</b><span>Price drift so far, games not started yet (83 props) &middot; 96 pending</span></div>
+<div><b class="negv">-3.93 pts</b><span>Price drift so far, games not started yet (83 props) &middot; 96 pending</span></div>
 </div><h3>By starting edge</h3><div class='scroll'><table class='ptab'><thead><tr><th>Edge</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>+2 to 3%</td><td class='n'>234</td><td class='n'>175</td><td class='n'>56.7%</td><td class='n'>56.0%</td><td class='n negv'>-0.7</td><td class='n'>-2.89</td></tr><tr><td>+3 to 4%</td><td class='n'>124</td><td class='n'>101</td><td class='n'>57.7%</td><td class='n'>58.4%</td><td class='n pos'>+0.7</td><td class='n'>-2.73</td></tr><tr><td>+4 to 6%</td><td class='n'>127</td><td class='n'>101</td><td class='n'>59.0%</td><td class='n'>49.5%</td><td class='n negv'>-9.5</td><td class='n'>-4.39</td></tr><tr><td>+6% or more</td><td class='n'>29</td><td class='n'>19</td><td class='n'>62.7%</td><td class='n'>73.7%</td><td class='n pos'>+11.0</td><td class='n'>-5.02</td></tr></tbody></table></div><h3>By sport</h3><div class='scroll'><table class='ptab'><thead><tr><th>Sport</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>CFB</td><td class='n'>15</td><td class='n'>0</td><td class='n'>&ndash;</td><td class='n'>&ndash;</td><td class='n '>&ndash;</td><td class='n'>-5.49</td></tr><tr><td>NFL</td><td class='n'>58</td><td class='n'>39</td><td class='n'>58.0%</td><td class='n'>46.2%</td><td class='n negv'>-11.9</td><td class='n'>-5.74</td></tr><tr><td>NBA</td><td class='n'>291</td><td class='n'>246</td><td class='n'>57.8%</td><td class='n'>56.1%</td><td class='n negv'>-1.7</td><td class='n'>-3.29</td></tr><tr><td>CBB</td><td class='n'>37</td><td class='n'>35</td><td class='n'>57.5%</td><td class='n'>51.4%</td><td class='n negv'>-6.0</td><td class='n'>-1.47</td></tr><tr><td>NHL</td><td class='n'>113</td><td class='n'>76</td><td class='n'>57.9%</td><td class='n'>61.8%</td><td class='n pos'>+4.0</td><td class='n'>-2.44</td></tr></tbody></table></div><h3>By site</h3><div class='scroll'><table class='ptab'><thead><tr><th>Site</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>PrizePicks</td><td class='n'>432</td><td class='n'>330</td><td class='n'>57.7%</td><td class='n'>55.8%</td><td class='n negv'>-2.0</td><td class='n'>-3.35</td></tr><tr><td>Underdog</td><td class='n'>241</td><td class='n'>185</td><td class='n'>57.8%</td><td class='n'>56.8%</td><td class='n negv'>-1.0</td><td class='n'>-3.66</td></tr></tbody></table></div><h3>By rule set</h3><div class='scroll'><table class='ptab'><thead><tr><th>Set</th><th>Props</th><th>Graded</th><th>Expected</th><th>Actual</th><th>Diff (pts)</th><th>CLV, played (pts)</th></tr></thead><tbody><tr><td>Original rules (Dec 11-12)</td><td class='n'>229</td><td class='n'>211</td><td class='n'>57.8%</td><td class='n'>57.8%</td><td class='n pos'>+0.1</td><td class='n'>-3.69</td></tr><tr><td>Original rules + 3-book layer</td><td class='n'>256</td><td class='n'>157</td><td class='n'>57.6%</td><td class='n'>55.4%</td><td class='n negv'>-2.2</td><td class='n'>-2.90</td></tr><tr><td>Strict rules (Dec 12-15)</td><td class='n'>29</td><td class='n'>28</td><td class='n'>59.4%</td><td class='n'>42.9%</td><td class='n negv'>-16.5</td><td class='n'>-3.04</td></tr></tbody></table></div><h3>Latest graded props</h3><div class='scroll'><table class='ptab'><thead><tr><th></th><th>Prop</th><th>Expected</th><th>At close</th><th>Result</th></tr></thead><tbody><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Tomas Hertl</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; UD</small></td><td class='n'>62.9%</td><td class='n'>55.1%</td><td>got 0</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jack Eichel</b> Less 3.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP+UD</small></td><td class='n'>58.2%</td><td class='n'>57.2%</td><td>got 3</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Will Smith</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP</small></td><td class='n'>57.8%</td><td class='n'>61.4%</td><td>got 1</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Trevor Connelly</b> Less 2.5 Shots on Goal<small>NHL &middot; San Jose Sharks @ Vegas Golden Knights &middot; PP</small></td><td class='n'>57.4%</td><td class='n'>56.5%</td><td>got 7</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Walker Kessler</b> Less 11.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>60.2%</td><td class='n'>59.2%</td><td>got 12</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Jonathan Kuminga</b> Less 1.5 3PM<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>59.4%</td><td class='n'>51.8%</td><td>got 3</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ziaire Williams</b> Less 9.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>58.8%</td><td class='n'>58.8%</td><td>got 6</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>LaMelo Ball</b> Less 3.5 3PM<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>58.5%</td><td class='n'>52.5%</td><td>got 5</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Quentin Grimes</b> Less 2.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD+PP</small></td><td class='n'>58.5%</td><td class='n'>50.7%</td><td>got 4</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jake LaRavia</b> Less 6.5 Points<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD+PP</small></td><td class='n'>58.1%</td><td class='n'>59.6%</td><td>got 6</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Luka Doncic</b> Less 47.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD</small></td><td class='n'>57.0%</td><td class='n'>56.2%</td><td>got 50</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jaden McDaniels</b> Less 16.5 Points<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.8%</td><td class='n'>42.5%</td><td>got 15</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Austin Reaves</b> Less 9.5 Reb+Ast<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.6%</td><td class='n'>59.9%</td><td>got 14</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Matisse Thybulle</b> Less 2.5 Rebounds<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; PP</small></td><td class='n'>56.5%</td><td class='n'>55.9%</td><td>got 4</td></tr><tr><td><span class='mk void'>&ndash;</span></td><td><b>Terrence Shannon Jr.</b> Less 17.5 PRA<small>NBA &middot; Los Angeles Lakers @ Minnesota Timberwolves &middot; UD</small></td><td class='n'>59.6%</td><td class='n'>62.1%</td><td>DNP</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Jackson LaCombe</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; PP</small></td><td class='n'>58.2%</td><td class='n'>55.2%</td><td>got 0</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Filip Hronek</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; UD</small></td><td class='n'>56.7%</td><td class='n'>52.5%</td><td>got 2</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ian Moore</b> Less 1.5 Shots on Goal<small>NHL &middot; Vancouver Canucks @ Anaheim Ducks &middot; PP</small></td><td class='n'>56.5%</td><td class='n'>54.9%</td><td>got 0</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Victor Eklund</b> Less 1.5 Shots on Goal<small>NHL &middot; New York Islanders @ Colorado Avalanche &middot; PP</small></td><td class='n'>58.8%</td><td class='n'>58.6%</td><td>got 2</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Martin Necas</b> Less 2.5 Shots on Goal<small>NHL &middot; New York Islanders @ Colorado Avalanche &middot; PP</small></td><td class='n'>56.3%</td><td class='n'>53.7%</td><td>got 4</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Ryan Rollins</b> More 13.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>59.9%</td><td class='n'>52.4%</td><td>got 16</td></tr><tr><td><span class='mk miss'>&#10007;</span></td><td><b>Brayden Burries</b> Less 19.5 Pts+Reb<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>58.5%</td><td class='n'>53.7%</td><td>got 21</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Kel&#x27;el Ware</b> Less 13.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; UD+PP</small></td><td class='n'>57.1%</td><td class='n'>52.9%</td><td>got 7</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Amen Thompson</b> Less 26.5 PRA<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; PP</small></td><td class='n'>56.9%</td><td class='n'>55.4%</td><td>got 19</td></tr><tr><td><span class='mk hit'>&#10003;</span></td><td><b>Alperen Sengun</b> Less 20.5 Points<small>NBA &middot; Milwaukee Bucks @ Houston Rockets &middot; UD+PP</small></td><td class='n'>56.8%</td><td class='n'>50.2%</td><td>got 15</td></tr></tbody></table></div><p class="note">Full history for Excel: prop_history.csv in your prop-finder folder.</p>
 
 <h2>Found earlier today</h2>
@@ -163,13 +167,18 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Gavin McKenna</b></td><td>Shots on Goal</td>
 <td class="n">1.5</td><td>Less</td>
-<td class="n">+3.9%</td><td>11:33</td><td>13:46</td>
+<td class="n">+3.9%</td><td>11:33</td><td>13:52</td>
 <td><span class="live">Still +EV</span></td></tr><tr data-site="underdog">
 <td><span class="ud">Underdog</span></td>
 <td><b>Nickeil Alexander-Walker</b></td><td>Points</td>
 <td class="n">22.5</td><td>Less</td>
-<td class="n">+4.0%</td><td>13:38</td><td>13:46</td>
-<td><span class="live">Still +EV</span></td></tr><tr data-site="underdog">
+<td class="n">+4.3%</td><td>13:38</td><td>13:52</td>
+<td><span class="live">Still +EV</span></td></tr><tr data-site="prizepicks">
+<td><span class="pp">PrizePicks</span></td>
+<td><b>Zaccharie Risacher</b></td><td>Pts+Ast</td>
+<td class="n">12.5</td><td>Less</td>
+<td class="n">+12.3%</td><td>12:32</td><td>13:47</td>
+<td><span class="gone">Gone</span></td></tr><tr data-site="underdog">
 <td><span class="ud">Underdog</span></td>
 <td><b>Brock Schott</b></td><td>Rec Yds</td>
 <td class="n">8.5</td><td>More</td>
@@ -474,11 +483,6 @@ a.go.sm{font-size:12.5px;padding:4px 10px;margin-top:4px}
 <td><b>Legend Glasker</b></td><td>Rec Yds</td>
 <td class="n">51.5</td><td>More</td>
 <td class="n">+12.6%</td><td>12:32</td><td>12:54</td>
-<td><span class="gone">Gone</span></td></tr><tr data-site="prizepicks">
-<td><span class="pp">PrizePicks</span></td>
-<td><b>Zaccharie Risacher</b></td><td>Pts+Ast</td>
-<td class="n">12.5</td><td>Less</td>
-<td class="n">+12.3%</td><td>12:32</td><td>12:54</td>
 <td><span class="gone">Gone</span></td></tr><tr data-site="prizepicks">
 <td><span class="pp">PrizePicks</span></td>
 <td><b>Cole Hutson</b></td><td>Assists</td>
